@@ -1,1 +1,3 @@
-Welcome to the react-native-tutorial wiki!
+react-nativeを始めた時のメモとして残します。
+react自体も触ったことないので、ゆっくり進めますw
+チュートリアルなどで書いたソースも随時あげていきます。
